@@ -154,7 +154,7 @@ Image → CNN (ResNet50) → Feature Maps (7×7×2048)
 
 # 👨‍💻 Author
 
-Anmol Kumar
+Amarjeet Kushwaha
 Medical Image Captioning Project
 
 ---
